@@ -95,6 +95,9 @@
       if (!agent) {
         return;
       }
+      if (agentId === this.currentAgentId && this.view.isPanelOpen()) {
+        return;
+      }
       this.cancelDictation();
       this.stopSpeaking();
 
@@ -503,6 +506,9 @@
         } catch (error) {
           this.isSpeaking = false;
         }
+      }
+      if (this.view && typeof this.view.destroy === 'function') {
+        this.view.destroy();
       }
     }
   }
