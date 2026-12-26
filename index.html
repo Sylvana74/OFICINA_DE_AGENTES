@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oficina virtual isométrica de tus 5 agentes de IA.">
+  <title>Oficina de Agentes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#office-scene">Saltar a la oficina</a>
+
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true"><span class="brand__cube"></span></span>
+        <div class="brand__text">
+          <p class="brand__eyebrow">Equipo local-first</p>
+          <h1 class="brand__title">Oficina de Agentes</h1>
+          <p class="brand__subtitle">Cinco especialistas, una sala. Elegí un escritorio para pedirle trabajo al agente.</p>
+        </div>
+      </div>
+      <ul class="legend" aria-label="Estados de los agentes">
+        <li class="legend__item"><span class="legend__dot legend__dot--waiting" aria-hidden="true"></span>En espera</li>
+        <li class="legend__item"><span class="legend__dot legend__dot--working" aria-hidden="true"></span>Trabajando</li>
+        <li class="legend__item"><span class="legend__dot legend__dot--ready" aria-hidden="true"></span>Listo</li>
+      </ul>
+    </header>
+
+    <main class="office-layout">
+      <section class="scene-area" aria-label="Escena de la oficina">
+        <div id="office-scene" class="office-scene" role="region" aria-label="Escritorios de los agentes" tabindex="-1"></div>
+        <p class="scene-hint">Tocá un escritorio para dictarle un pedido o armar un prompt.</p>
+      </section>
+      <aside id="side-panel" class="side-panel" aria-label="Panel del agente" hidden></aside>
+    </main>
+
+    <footer class="site-footer">
+      <p>Todo se guarda en este navegador. Sin cuentas ni servidores.</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p class="noscript">Necesitás activar JavaScript para entrar a la oficina.</p>
+  </noscript>
+
+  <script src="js/models/OfficeModel.js" defer></script>
+  <script src="js/views/OfficeView.js" defer></script>
+  <script src="js/controllers/OfficeController.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
